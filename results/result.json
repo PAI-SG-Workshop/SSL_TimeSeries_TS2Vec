@@ -1,0 +1,17 @@
+{
+ "name": "ts_ts2vec",
+ "group": "SSL",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no convergence / probe not better than random-init",
+ "metric": "speed-forecast MSE (m/s)^2",
+ "value": 9.8344,
+ "chance": 0.916,
+ "first10_loss": 1.57519,
+ "last10_loss": 0.131,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 07:41",
+ "notes": "1491 train / 764 test windows; target = mean forward speed over the next 10 steps; steps 3000"
+}
